@@ -1,0 +1,6 @@
+{
+  "name": "BAYANG AI",
+  "description": "Studio Produksi Konten Afiliasi Berbasis AI dalam Bahasa Indonesia untuk Semua Perangkat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
