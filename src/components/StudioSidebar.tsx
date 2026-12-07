@@ -1,7 +1,7 @@
-import { Calculator, Clapperboard, FolderKanban, MapPin, Mic } from "lucide-react";
+import { Calculator, Clapperboard, FolderKanban, Mic } from "lucide-react";
 import { STUDIO_HERO_IMAGE } from "../data/seedProjects";
 
-export type StudioTab = "studio" | "pustaka" | "suara" | "kalkulator" | "lokasi";
+export type StudioTab = "studio" | "pustaka" | "suara" | "kalkulator";
 
 interface StudioSidebarProps {
   activeTab: StudioTab;
@@ -32,12 +32,6 @@ const NAV_ITEMS: Array<{
     label: "Suara & Live",
     sublabel: "Sulih Suara & Komentar",
     icon: Mic,
-  },
-  {
-    id: "lokasi",
-    label: "Peta Lokasi",
-    sublabel: "Lokasi Syuting & Toko",
-    icon: MapPin,
   },
   {
     id: "kalkulator",

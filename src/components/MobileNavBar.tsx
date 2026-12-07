@@ -1,4 +1,4 @@
-import { Calculator, Clapperboard, FolderKanban, MapPin, Mic } from "lucide-react";
+import { Calculator, Clapperboard, FolderKanban, Mic } from "lucide-react";
 import type { StudioTab } from "./StudioSidebar";
 
 interface MobileNavBarProps {
@@ -10,8 +10,7 @@ const MOBILE_TABS: Array<{ id: StudioTab; label: string; icon: typeof Clapperboa
   { id: "studio", label: "Studio", icon: Clapperboard },
   { id: "pustaka", label: "Pustaka", icon: FolderKanban },
   { id: "suara", label: "Suara", icon: Mic },
-  { id: "lokasi", label: "Lokasi", icon: MapPin },
-  { id: "kalkulator", label: "Komisi", icon: Calculator },
+  { id: "kalkulator", label: "Kalkulator", icon: Calculator },
 ];
 
 export function MobileNavBar({ activeTab, onSelectTab }: MobileNavBarProps) {
@@ -20,7 +19,7 @@ export function MobileNavBar({ activeTab, onSelectTab }: MobileNavBarProps) {
       aria-label="Navigasi Bawah Perangkat Sentuh"
       className="lg:hidden fixed bottom-0 left-0 right-0 z-40 h-14 bg-white/95 dark:bg-[#111827]/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800"
     >
-      <div className="grid grid-cols-5 h-full max-w-xl mx-auto">
+      <div className="grid grid-cols-4 h-full max-w-xl mx-auto">
         {MOBILE_TABS.map((tab) => {
           const Icon = tab.icon;
           const isActive = activeTab === tab.id;
